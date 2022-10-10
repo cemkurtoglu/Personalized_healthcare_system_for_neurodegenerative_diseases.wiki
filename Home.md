@@ -1,0 +1,1 @@
+Welcome to the Bogazici University SWE 599 project on Personalized_healthcare_system_for_neurodegenerative_diseases. Supervised by Assistant Professor İnci M. Baytaş and Professor Suzan Üsküdarlı.

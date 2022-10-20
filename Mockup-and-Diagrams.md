@@ -2,6 +2,11 @@
 
 <img width="827" alt="Screen Shot 2022-10-20 at 16 37 05" src="https://user-images.githubusercontent.com/16313464/196963753-b8582e90-b94c-4347-8160-d3c22d066629.png">
 
+# Mockup 
+
+<img width="1102" alt="Screen Shot 2022-10-20 at 17 35 14" src="https://user-images.githubusercontent.com/16313464/196978600-ce2ea3a4-92e6-4277-9792-6ef2b9ed31ec.png">
+
+
 # Dementia Treatment Examination/Assessment Process
 
 1. Demographic information (age, gender, education...)
@@ -29,4 +34,5 @@
 > * Eye Movement
 > 3. Speech, Conversation, language tests.
 > 4. Brain Scanning.
+
 

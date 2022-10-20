@@ -6,3 +6,10 @@
 4. The system should display the cognitive assessment form under 4 titles, which are Demographic Information, Cognitive Test, Movement Test, Speech-Conversation-Language Test and Brain Scanning.
 5. Once the cognitive assessment form is complete and submitted, the system should display the diagnosis in another page once the medical worker submits the form.
 6. Once the cognitive assessment form is complete and submitted, The system should display patient records with similar symptoms.
+
+***
+
+# Non Functional Requirements
+
+1. The system should be built on Django framework.
+2. The system should be dockerized.

@@ -7,3 +7,10 @@
 * Add Suzan and İnci hoca as project advisors.
 * Create the basics for repo's wiki page.
 * Setup a meeting for requirements elicitation.
+
+### Meeting - 27-Oct-22
+
+#### Agenda
+* Go over the mockups
+* Go over the project plan
+* Go over the web app development plan 

@@ -14,3 +14,8 @@
 * Go over the mockups
 * Go over the project plan
 * Go over the web app development plan 
+
+#### Summary
+* Inci hoca will send me a dataset to work on.
+* Start working on the form.
+* Start working on the results page.

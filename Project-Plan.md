@@ -4,3 +4,8 @@
 
 
 <img width="2466" alt="Screen Shot 2022-10-20 at 14 11 57" src="https://user-images.githubusercontent.com/16313464/196933640-36fedd4c-1e3d-453d-b600-080f91b1122c.png">
+
+
+# Updated Gant Chart - 10.November.2023
+
+![image](https://user-images.githubusercontent.com/16313464/201118427-34fca8d8-6549-4ad6-bb2d-6c0a2a689b63.png)
